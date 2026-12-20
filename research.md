@@ -29,7 +29,7 @@ permalink: /research/
     <a href="https://doi.org/10.1086/744508" target="_blank"><strong>Consumption Partial Insurance in the Presence of Tail Income Risk</strong></a>
   </div>
   <div class="paper-meta">
-    with <a href="https://www.mcgill.ca/desautels/anisha-ghosh" target="_blank">A. Ghosh</a>. Forthcoming, <i>Journal of Political Economy - Macro</i>, 2026.
+    with <a href="https://www.mcgill.ca/desautels/anisha-ghosh" target="_blank">A. Ghosh</a>. <i>Journal of Political Economy - Macro</i>, Forthcoming 2027.
   </div>
   <div class="paper-links">
     <span class="abstract-toggle" onclick="toggleAbstract(this, 'abs-insurance')">▷ Abstract</span>
@@ -48,7 +48,7 @@ permalink: /research/
     <a href="https://doi.org/10.4337/9781800884755.00024" target="_blank"><strong>Income Shocks and their Transmission into Consumption</strong></a>
   </div>
   <div class="paper-meta">
-    with <a href="https://edmundcrawley.com/" target="_blank">E. S. Crawley</a>. Forthcoming, <i>Elgar Encyclopedia of Consumption</i>, 2026.
+    with <a href="https://edmundcrawley.com/" target="_blank">E. S. Crawley</a>. <i>Elgar Encyclopedia of Consumption</i>, 2026.
   </div>
   <div class="paper-links">
     <span class="abstract-toggle" onclick="toggleAbstract(this, 'abs-income')">▷ Abstract</span>
