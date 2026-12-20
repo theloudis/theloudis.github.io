@@ -45,7 +45,7 @@ permalink: /research/
 
 <div class="paper-entry">
   <div class="paper-title">
-    <a href="https://www.e-elgar.com/shop/gbp/elgar-encyclopedia-of-consumption-9781800884748.html" target="_blank"><strong>Income Shocks and their Transmission into Consumption</strong></a>
+    <a href="https://doi.org/10.4337/9781800884755.00024" target="_blank"><strong>Income Shocks and their Transmission into Consumption</strong></a>
   </div>
   <div class="paper-meta">
     with <a href="https://edmundcrawley.com/" target="_blank">E. S. Crawley</a>. Forthcoming, <i>Elgar Encyclopedia of Consumption</i>, 2026.
@@ -62,7 +62,7 @@ permalink: /research/
 
 <div class="paper-entry">
   <div class="paper-title">
-    <a href="https://academic.oup.com/ej/article-abstract/135/665/354/7712477?redirectedFrom=fulltext&login=false" target="_blank"><strong>Commitment and the Dynamics of Household Labour Supply</strong></a>
+    <a href="https://doi.org/10.1093/ej/ueae065" target="_blank"><strong>Commitment and the Dynamics of Household Labour Supply</strong></a>
   </div>
   <div class="paper-meta">
     with <a href="https://sites.google.com/site/jvelilla1992/" target="_blank">J. Velilla</a>, <a href="https://econ.columbia.edu/econpeople/pierre-andre-chiappori-2/" target="_blank">P.-A. Chiappori</a>, <a href="https://sites.google.com/site/joseignaciogimeneznadal/home" target="_blank">J. I. Gimenez-Nadal</a>, and <a href="https://personal.unizar.es/jamolina/" target="_blank">A. Molina</a>. <i>Economic Journal</i>, 135(665), 2025.
@@ -83,7 +83,7 @@ permalink: /research/
 
 <div class="paper-entry">
   <div class="paper-title">
-    <a href="https://www.aeaweb.org/articles/pdf/doi/10.1257/mic.20200220" target="_blank"><strong>Togetherness in the Household</strong></a>
+    <a href="https://doi.org/10.1257/mic.20200220" target="_blank"><strong>Togetherness in the Household</strong></a>
   </div>
   <div class="paper-meta">
     with <a href="https://sites.google.com/site/samlcosaert/" target="_blank">S. Cosaert</a> and <a href="https://liser.elsevierpure.com/en/persons/bertrand-verheyden/" target="_blank">B. Verheyden</a>. <i>American Economic Journal: Microeconomics</i>, 15(1), 2023.
@@ -103,7 +103,7 @@ permalink: /research/
 
 <div class="paper-entry">
   <div class="paper-title">
-    <a href="https://www.sciencedirect.com/science/article/abs/pii/S0014292121001185?via%3Dihub" target="_blank"><strong>Consumption Inequality across Heterogeneous Families</strong></a>
+    <a href="https://doi.org/10.1016/j.euroecorev.2021.103765" target="_blank"><strong>Consumption Inequality across Heterogeneous Families</strong></a>
   </div>
   <div class="paper-meta">
     <i>European Economic Review</i>, 136, 2021.
